@@ -3,3 +3,4 @@
 - 2025-12-30: Light docs review: the wording in the intro could be tightened a little.
 - 2026-01-03: Short tidy-up of my personal notes for this repo.
 - 2026-01-05: Thought about simplifying a helper or two; nothing urgent, just noted it down.
+- 2026-01-12: Noted a small improvement for the error messages and moved on.
