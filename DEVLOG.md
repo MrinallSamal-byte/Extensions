@@ -4,3 +4,4 @@
 - 2026-01-03: Short tidy-up of my personal notes for this repo.
 - 2026-01-05: Thought about simplifying a helper or two; nothing urgent, just noted it down.
 - 2026-01-12: Noted a small improvement for the error messages and moved on.
+- 2026-01-13: Drafted a few bullet points to expand into proper docs later.
