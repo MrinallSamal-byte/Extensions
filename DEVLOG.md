@@ -6,3 +6,4 @@
 - 2026-01-12: Noted a small improvement for the error messages and moved on.
 - 2026-01-13: Drafted a few bullet points to expand into proper docs later.
 - 2026-01-16: Checked recent issues and bookmarked the ones that look quick to handle.
+- 2026-01-19: Glanced over the configuration files and wrote down what each one does.
