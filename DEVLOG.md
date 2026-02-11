@@ -11,3 +11,4 @@
 - 2026-01-30: Reviewed my todo list for this project and trimmed it down to the essentials.
 - 2026-02-03: Looked through the recent changes once more before moving on.
 - 2026-02-06: Added a reminder to look at naming consistency in a future pass.
+- 2026-02-11: Left a reminder to expand the examples section when there is a quiet moment.
