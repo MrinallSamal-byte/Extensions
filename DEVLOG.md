@@ -12,3 +12,4 @@
 - 2026-02-03: Looked through the recent changes once more before moving on.
 - 2026-02-06: Added a reminder to look at naming consistency in a future pass.
 - 2026-02-11: Left a reminder to expand the examples section when there is a quiet moment.
+- 2026-02-18: Noted a few naming nits while browsing the source and left reminders for a cleanup pass.
