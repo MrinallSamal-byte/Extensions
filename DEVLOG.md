@@ -17,3 +17,4 @@
 - 2026-01-02: Brief check-in: re-ran the usual commands and jotted down the result.
 - 2026-01-12: Noted that a short example would help explain the main entry point.
 - 2026-01-22: Jotted down one edge case worth checking when there is time.
+- 2026-04-13: Checked the build steps locally; everything behaved as expected.
