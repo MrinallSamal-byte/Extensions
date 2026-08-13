@@ -19,3 +19,4 @@
 - 2026-01-22: Jotted down one edge case worth checking when there is time.
 - 2026-04-13: Checked the build steps locally; everything behaved as expected.
 - 2026-05-19: Followed up on a small question from earlier and noted the answer.
+- 2026-08-13: Jotted down two follow-up questions about the current structure.
