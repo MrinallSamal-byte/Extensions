@@ -22,3 +22,4 @@
 - 2026-08-13: Jotted down two follow-up questions about the current structure.
 - 2026-09-13: Quick skim of the recent work to make sure the notes are still accurate.
 - 2026-09-17: Checked that the instructions still line up with the current files.
+- 2026-12-31: shortened a couple of long-winded paragraphs.
